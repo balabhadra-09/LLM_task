@@ -1,0 +1,47 @@
+{
+    "code": {
+        "successCode": true,
+        "errorCode": false,
+        "serverErrorCode": false
+    },
+    "success": {
+        "INSERT": "Record inserted successfully.",
+        "UPDATE": "Record updated successfully.",
+        "FETCH": "Record fetched successfully.",
+        "DELETE": "Record deleted successfully.",
+        "OTP_SEND_TO_EMAIL": "OTP sent to mail successfully.",
+        "OTP_VERIFY":"OTP Verified Successfully.",
+        "LOGIN": "Login Successful",
+        "LOGOUT": "Logout Successful",
+        "CERTIFY_ELIGIBLE": "Certificate Eligible",
+        "GEN_CERTIFICATE": "Certificate Generated successfully"
+    },
+    "error": {
+        "NOT_FOUND":"User Not Found",
+        "INSERT": "Error: Record inserted unsuccessfully.",
+        "UPDATE": "Error: Record updated unsuccessfully.",
+        "FETCH": "Error: Record fetched unsuccessfully.",
+        "DELETE": "Error: Record deleted unsuccessfully.",
+        "INTERNAL_SERVER_ERROR": "Internal Server Error.",
+        "COMMON_MSG": "Please try again.",
+        "OTP_SEND_TO_EMAIL": "Error: OTP sent to mail unsuccessfully.",
+        "OTP_VERIFY":" OTP Could not Verified Successfully.",
+        "LOGIN":"Error: Login unsuccessful",
+        "UNAUTHORIZED": "Unauthorized Access",
+        "CERTIFY_ELIGIBLE": "Certificate Not Eligible",
+        "GEN_CERTIFICATE": "Error: Certificate Generated unsuccessfully",
+        "CERTIFICATE_EXISTS": "Certificate Already exists",
+        "PROGRESS_EXISTS": "Progress already exists",
+        "REGISTRATION_FAIL":"Please register in the following link - https://connect.eduskillsfoundation.org/test/",
+        "RECORD_EXISTS":"You have already uploaded the certificate.",
+        "BAD_REQUEST" : "Bad request",
+        "MISSING_REQUIRED_FIELDS": "Missing required fields"
+    },
+    "token": {
+        "TOKEN_NOT_FOUND": "No token provided",
+        "TOKEN_INVALID": "Invalid token"
+    },
+    "email": {
+        "EMAIL_OTP_CODE":"Your Login OTP Code"
+    }
+}
